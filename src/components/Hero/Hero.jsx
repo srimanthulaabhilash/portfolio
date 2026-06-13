@@ -5,6 +5,7 @@ export default function Hero({
   role = 'Java Full Stack Developer',
   intro = 'I build scalable backend systems and intuitive frontends. Passionate about clean code, microservices, and turning ideas into reliable software.',
   avatar,
+  phone,
 }) {
   return (
     <section id="hero" className={styles.hero}>
@@ -15,6 +16,7 @@ export default function Hero({
           <h1 className={styles.name}>{name}</h1>
           <p className={styles.role}>{role}</p>
           <p className={styles.intro}>{intro}</p>
+          {phone && <p className={styles.phone}>📞 {phone}</p>}
           <div className={styles.actions}>
             <a href="#contact" className={styles.primaryBtn}>
               Contact Me

@@ -18,6 +18,13 @@ export default function Projects({ projects }) {
               style={{ transitionDelay: `${i * STAGGER_DELAY}s` }}
             >
               <h3 className={styles.cardTitle}>{project.name}</h3>
+              {(project.company || project.period) && (
+                <p className={styles.meta}>
+                  {project.company && <span className={styles.company}>{project.company}</span>}
+                  {project.company && project.period && ' · '}
+                  {project.period && <span className={styles.period}>{project.period}</span>}
+                </p>
+              )}
               <p className={styles.description}>{project.description}</p>
               <ul className={styles.techList}>
                 {project.tech.map((t) => (

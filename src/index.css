@@ -35,7 +35,7 @@
   --text-5xl: 3rem;
   
   /* Spacing */
-  --space-section: clamp(4rem, 10vw, 6rem);
+  --space-section: clamp(3rem, 8vw, 4rem);
   --space-block: 1.5rem;
   --container-max: 1100px;
   --nav-height: 72px;
